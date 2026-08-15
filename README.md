@@ -1,1 +1,3 @@
-# 2400002280--V-V-n-Vinh--nop-bai-giua-ki
+VÕ VĂN VINH 
+2400002280
+NỘP BÀI GIỮA KÌ ĐỢT 2 MÔN THIẾT KẾ VÀ PHÁT TRIỂN ỨNG DỤNG WEB
